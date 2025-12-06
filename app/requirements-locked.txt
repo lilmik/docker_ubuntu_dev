@@ -112,7 +112,7 @@ Twisted==25.5.0
 typing-inspection==0.4.2
 typing_extensions==4.15.0
 tzdata==2025.2
-urllib3==2.5.0
+urllib3==2.6.0
 uvicorn==0.37.0
 vine==5.1.0
 w3lib==2.3.1
